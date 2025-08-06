@@ -19,7 +19,7 @@ class ListController extends Controller
         return Inertia::render('Lists/Index', [
             'lists'=>$lists,
             'flash'=>[
-                'seccess'=>session('seccess'),
+                'success'=>session('success'),
                 'error'=>session('error')
             ],
         ]);
