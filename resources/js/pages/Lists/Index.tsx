@@ -144,7 +144,7 @@ const handleDelete = (listId: number)=> {
                             </div>
                             <div className="space-y-2">
                                 <Label htmlFor="description">
-                                    DEscription
+                                    Description
                                 </Label>
                                 <Textarea 
                                 required
@@ -153,8 +153,10 @@ const handleDelete = (listId: number)=> {
                                 id="description">
                                 </Textarea>
                             </div>
-                            <Button type="submit" disabled={processing}>
-                                {editingList ? 'Update' : 'Crate'}
+                            <Button 
+                            className="cursor-pointer"
+                            type="submit" disabled={processing}>
+                                {editingList ? 'Update' : 'Create'}
                             </Button>
                         </form>
                     </DialogContent>

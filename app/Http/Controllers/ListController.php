@@ -15,7 +15,7 @@ class ListController extends Controller
      */
     public function index()
     {
-        $lists = TaskList::where('user_id', Auth::id())->with('tasks')->get();
+        $lists = TaskList::where('user_id', Auth::id())->get();
         return Inertia::render('Lists/Index', [
             'lists'=>$lists,
             'flash'=>[
@@ -85,6 +85,6 @@ class ListController extends Controller
     public function destroy(TaskList $list)
     {
         $list->delete();
-        return redirect()->route('lists.index')->with('List Deleted Successfully');
+        return redirect()->route('lists.index')->with('success', 'List Deleted Successfully');
     }
 }
