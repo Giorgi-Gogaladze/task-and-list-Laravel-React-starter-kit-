@@ -317,7 +317,7 @@ export default function TasksIndex ({tasks, lists, filters, flash} : Props){
                                         <td className='p-4 align-middle'>
                                             {task.due_date ? (
                                                 <div className='flex items-center gap-2'>
-                                                    <Calendar className='h-4 w-4 text-muted-foreground'/>
+                                                    <Calendar className='h-4 w-4 text-white bg-white'/>
                                                     <span>{new Date(task.due_date).toLocaleDateString()}</span>
                                                 </div>
                                             ) : (
